@@ -14,7 +14,6 @@ I build end-to-end automation systems: from backend orchestration to the convers
 | --- | --- | --- |
 | 🤖 **WhatsApp AI Personal Assistant** | Multi-agent system that reads/writes email, manages calendar and tracks finances — long-term memory via vector DB, live web search for fresh context | n8n · Supabase · Qdrant · Redis · Docker · Whisper · OpenAI |
 | ⚙️ **[n8n Automation Portfolio](https://github.com/cellocellito/n8n-automation-portfolio)** | Production-grade n8n automations: self-healing workflow monitor, RAG with contradiction detection, PR review bot, document intelligence with human-in-the-loop | n8n · Gemini · Qdrant · HMAC-secured webhooks |
-| 🎯 **[AI-Powered CRM](https://github.com/cellocellito/CRM-Pulse-Sync)** | LLM-driven lead triage and automatic organization | n8n · LLM APIs · TypeScript |
 
 Professionally: built and maintained **20+ production n8n workflows** at Solutudo Brasil — saving **~6 hours/day** of manual work across customer service and back-office.
 
@@ -30,4 +29,4 @@ Professionally: built and maintained **20+ production n8n workflows** at Solutud
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/marcelo-ribeiro-lima-664076231) · [marcelomrl303@gmail.com](mailto:marcelomrl303@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/marcelo-ribeiro-lima) · [cello.official04@gmail.com](mailto:cello.official04@gmail.com)
